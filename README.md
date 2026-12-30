@@ -1,18 +1,22 @@
+<p>
 <a href="https://yvescharvis.fr"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banniere-sombre.svg">
   <img src="assets/banniere-clair.svg" alt="Du web, avec du sens. Yves Charvis, développeur web à Moulins." width="100%"></picture></a><br>
 <sub>1 898 signes, un par chose apprise, décidée ou réparée en 2026. Le signe orange, c’est moi.</sub>
+</p>
 
 Je suis Yves Charvis, **développeur web à Moulins**. Je crée des sites qui vous ressemblent et des outils qui vous simplifient la vie, du cahier des charges à la mise en production, puis dans la durée.
 
 Je travaille avec des artisans, des associations, des PME et de grands groupes. J’ai appris le code en autodidacte, sur le Site du Zéro. Indépendant depuis 2019, j’enseigne aussi à l’IUT de Moulins.
 
+<p>
 <a href="https://yvescharvis.fr/contact"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/boutons/projet-sombre.svg">
   <img src="assets/boutons/projet-clair.svg" alt="Parlons de votre projet"></picture></a>
 <a href="https://yvescharvis.fr/portfolio"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/boutons/travail-sombre.svg">
   <img src="assets/boutons/travail-clair.svg" alt="Découvrir mon travail"></picture></a>
+</p>
 
 <h3>
   <a href="https://yvescharvis.fr/services"><picture>
